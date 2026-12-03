@@ -1,4 +1,4 @@
-# 企业选品智能体
+# Product Planning Agent
 
 > 未经作者书面许可，不得将本项目用于商业用途。项目对接与商业授权请查看作者的 GitHub 主页。 [WuTaoYin](https://github.com/WuTaoYin)
 
