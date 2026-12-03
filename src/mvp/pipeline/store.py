@@ -11,6 +11,7 @@ import re
 import socket
 import threading
 import uuid
+import weakref
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable
@@ -30,6 +31,8 @@ class ResearchRun(db.Base):
 
 
 _lock = threading.RLock()
+_initialize_lock = threading.RLock()
+_initialized_engine_ref = None
 _INSTANCE_ID = uuid.uuid4().hex
 
 
@@ -159,7 +162,14 @@ def json_safe(obj):
 
 
 def initialize() -> None:
-    ResearchRun.__table__.create(db.get_engine(), checkfirst=True)
+    """Run the shared database schema bootstrap for explicit callers."""
+    global _initialized_engine_ref
+    with _initialize_lock:
+        engine = db.get_engine()
+        if _initialized_engine_ref is not None and _initialized_engine_ref() is engine:
+            return
+        db.init_db()
+        _initialized_engine_ref = weakref.ref(db.get_engine())
 
 
 def root_dir() -> Path:

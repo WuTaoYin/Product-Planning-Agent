@@ -517,6 +517,7 @@ class ExecutionLog(Base):
 
 _engine = None
 _SessionLocal: Optional[sessionmaker] = None
+_SCHEMA_INIT_LOCK = threading.RLock()
 
 
 def get_engine():
@@ -538,14 +539,15 @@ def get_session() -> Session:
 
 
 def init_db() -> None:
-    os.makedirs(DATA_DIR, exist_ok=True)
-    Base.metadata.create_all(get_engine())
-    _migrate_schema()
-    _ensure_default_projects()
-    _migrate_legacy_datasets()
-    _migrate_legacy_profiles()
-    _relocate_legacy_paths()
-    _relocate_run_paths()
+    with _SCHEMA_INIT_LOCK:
+        os.makedirs(DATA_DIR, exist_ok=True)
+        Base.metadata.create_all(get_engine())
+        _migrate_schema()
+        _ensure_default_projects()
+        _migrate_legacy_datasets()
+        _migrate_legacy_profiles()
+        _relocate_legacy_paths()
+        _relocate_run_paths()
 
 
 def _migrate_schema() -> None:
