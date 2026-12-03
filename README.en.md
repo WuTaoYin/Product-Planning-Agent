@@ -6,6 +6,8 @@
 
 ## Overview
 
+**Project scope.** This is a starter framework for building a tailored enterprise product research tool. It provides a locally runnable workspace, two research workflows, and integration interfaces. Before production use, teams need to connect authorized data sources and models, adapt collection, analysis, and scoring rules to their categories and business needs, and configure access controls, deployment, and operations.
+
 Product Planning Agent is a product research workspace for brand planning, retail assortment, and industry research teams. It brings product listings, prices, platform-displayed sales figures, social media content, consumer comments, and internal files into a research project. Teams can define the scope, organize the evidence, compare opportunities, and give colleagues a record they can review.
 
 **Category research** helps teams choose what to investigate further, such as comparing the available supply and recurring customer needs for notebooks, pencil cases, and desktop organizers. **Product deep dive** starts with a specific product and examines comparable listings, observed prices, and customer pain points. A team can run both in separate projects or start directly with a product it already has in mind.
