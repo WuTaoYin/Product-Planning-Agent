@@ -1,0 +1,19 @@
+/* The comments collector retains its existing capabilities, jobs and request handlers. */
+body[data-ui-surface="comments"] > header { max-width:none; margin:0; padding:0 0 26px; }
+body[data-ui-surface="comments"] > main { max-width:none; margin:0; padding:0 0 28px; }
+body[data-ui-surface="comments"] .eyebrow { color:var(--ui-faint); font-size:10px; letter-spacing:.12em; }
+body[data-ui-surface="comments"] h1 { font-size:28px; letter-spacing:-.045em; }
+body[data-ui-surface="comments"] :is(.metric,.detail-metric) { background:rgba(255,255,255,.018); border:1px solid rgba(255,255,255,.09); border-radius:13px; }
+body[data-ui-surface="comments"] :is(.status,.job) { background:rgba(255,255,255,.025); border-color:var(--ui-line); }
+body[data-ui-surface="comments"] .job[aria-current=true] { background:rgba(255,255,255,.075); border-color:rgba(255,255,255,.28); }
+body[data-ui-surface="comments"] .status[data-tone=ok] { color:var(--ui-green); border-color:rgba(140,219,188,.2); }
+body[data-ui-surface="comments"] :is(.status,.notice)[data-tone=warn] { color:var(--ui-amber); border-color:rgba(227,187,122,.2); background:rgba(227,187,122,.035); }
+body[data-ui-surface="comments"] :is(.status,.notice)[data-tone=bad] { color:var(--ui-red); border-color:rgba(237,157,157,.2); background:rgba(237,157,157,.035); }
+body[data-ui-surface="comments"] :is(.source-link,.download) { background:rgba(255,255,255,.025); border-color:var(--ui-line); border-radius:9px; transition:background-color 160ms,border-color 160ms; }
+body[data-ui-surface="comments"] :is(.source-link,.download):hover { background:var(--ui-hover); border-color:rgba(255,255,255,.24); }
+body[data-ui-surface="comments"] progress { height:5px; accent-color:#b8c3d0; }
+body[data-ui-surface="comments"] .hint { border-color:rgba(255,255,255,.2); }
+body[data-ui-surface="comments"] :is(.work-grid,.grid-two,.field-row) > * { min-width:0; }
+body[data-ui-surface="comments"] :is(.jobs,.record-list) { scrollbar-width:thin; scrollbar-color:#49505e transparent; }
+@media(max-width:1100px) { body[data-ui-surface="comments"] .grid-two { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:760px) { body[data-ui-surface="comments"] > header { display:block; padding:0 0 20px; } body[data-ui-surface="comments"] .back { display:inline-block; margin-top:14px; } body[data-ui-surface="comments"] h1 { font-size:24px; } body[data-ui-surface="comments"] .work-grid { grid-template-columns:minmax(0,1fr); } body[data-ui-surface="comments"] .detail-panel { border-left:0; border-top:1px solid var(--ui-line); padding:20px 0 0; } }

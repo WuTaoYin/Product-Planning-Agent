@@ -1,0 +1,27 @@
+{
+  "version": "1.1",
+  "status": "exploratory_research_heuristic",
+  "description": "Transparent multi-criteria screening, not a certified industry formula. Weights require later outcome calibration.",
+  "hot": {"sales_signal": 0.45, "social_attention": 0.25, "survey_interest": 0.30},
+  "potential": {"sales_signal": 0.30, "sample_supply_gap": 0.20, "unmet_need": 0.25, "survey_interest": 0.25},
+  "pain": {"frequency": 0.50, "severity": 0.30, "cross_platform": 0.20},
+  "price": {"sales_signal": 1.0},
+  "price_binning": {
+    "method": "fd_equal_width",
+    "small_sample_threshold": 30,
+    "max_bins": 12,
+    "nice_steps": [1, 2, 2.5, 5, 10],
+    "minimum_width": 0.01,
+    "outliers": "retain_all"
+  },
+  "minimum_coverage": 0.50,
+  "sensitivity_relative_weight_change": 0.20,
+  "normalization": "Category median within each platform, then platform empirical percentile; equal average across available platforms. Questionnaire uses respondent share. Missing values excluded with original-weight coverage reported.",
+  "limitations": [
+    "Observed SKU density is a sampling proxy; a small sample cannot establish low market competition.",
+    "Sales without a common reporting window cannot establish growth or comparable market share.",
+    "Without costs and verified conversion, potential is screening priority, not profit or ROI.",
+    "Convenience questionnaire results are sample preferences, not population estimates.",
+    "Scores with different metric/platform coverage have limited comparability."
+  ]
+}

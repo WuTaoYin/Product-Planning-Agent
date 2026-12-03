@@ -1,0 +1,66 @@
+{
+  "version": "adaptive_evidence_v1",
+  "status": "measurement_protocol_not_validated_optimal_sample_size",
+  "default_keyword_checkpoint": 24,
+  "default_items_per_keyword": 30,
+  "default_comment_checkpoint": 30,
+  "candidate_ranges": {
+    "keywords_per_platform": [20, 30],
+    "items_per_keyword": [20, 40],
+    "comments_per_item": [20, 40]
+  },
+  "comment_checkpoints": [20, 30, 40, 50, 100, 200],
+  "global_count_cap": null,
+  "monetary_cap": null,
+  "query_intents": [
+    {"intent": "usage_experience", "suffix": "使用体验"},
+    {"intent": "usage_context", "suffix": "使用场景"},
+    {"intent": "gift_context", "suffix": "送礼"},
+    {"intent": "price_context", "suffix": "价格"},
+    {"intent": "alternatives", "suffix": "替代"}
+  ],
+  "wave1_query_intents": [
+    {"intent": "usage_experience", "suffix": "使用体验"},
+    {"intent": "usage_context", "suffix": "使用场景"},
+    {"intent": "gift_context", "suffix": "送礼"},
+    {"intent": "audience_context", "suffix": "适合人群"},
+    {"intent": "purchase_motive", "suffix": "购买理由"},
+    {"intent": "price_context", "suffix": "价格"},
+    {"intent": "price_band", "suffix": "平价"},
+    {"intent": "price_band", "suffix": "高端"},
+    {"intent": "alternatives", "suffix": "替代"},
+    {"intent": "category_comparison", "suffix": "品类对比"},
+    {"intent": "design_preference", "suffix": "设计"},
+    {"intent": "material_preference", "suffix": "材质"}
+  ],
+  "wave2_query_intents": [
+    {"intent": "usage_experience", "suffix": "使用体验"},
+    {"intent": "usage_context", "suffix": "使用场景"},
+    {"intent": "gift_context", "suffix": "送礼"},
+    {"intent": "price_context", "suffix": "价格"},
+    {"intent": "specification", "suffix": "规格"},
+    {"intent": "material", "suffix": "材质"},
+    {"intent": "design_preference", "suffix": "设计"},
+    {"intent": "direct_competitor", "suffix": "同类对比"},
+    {"intent": "alternatives", "suffix": "替代"},
+    {"intent": "after_sales", "suffix": "售后"},
+    {"intent": "durability", "suffix": "耐用"}
+  ],
+  "diagnostic_suggestion_suffixes": ["缺点", "不好用", "追评"],
+  "wave2_diagnostic_suggestion_suffixes": ["使用问题", "损坏", "缺点", "不好用", "追评"],
+  "cross_platform_stage_dependency": {
+    "status": "research_design_only",
+    "ecommerce_candidate_review_to_social_query_handoff_implemented": false,
+    "note": "电商探索、候选品类审核后再生成社媒查询仍是研究设计；当前采集器未实现审核后的跨平台阶段依赖。"
+  },
+  "source_roles": {
+    "social": "discover_contexts_preferences_and_traceable_need_hypotheses",
+    "ecommerce_feedback": "inspect_observed_product_use_and_unresolved_issues",
+    "ecommerce_price_sales": "describe_comparable_product_time_window_observations",
+    "survey": "compare_stated_candidate_preferences_not_confirm_purchases"
+  },
+  "stopping_rule": "no_automatic_saturation_from_count_or_pool_exhaustion",
+  "cross_wave_rule": "recollected_text_is_not_new_independent_evidence",
+  "weights": null,
+  "note": "首轮24关键词/每词30对象/每对象30评论及候选范围仅为可覆盖的操作检查点，不是总上限、实际取得数或已验证最优量；不同字符串不证明语义差异，诊断流独立记分母，没有未经校准的固定商业权重。"
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API 接口设置 · 商品企划工作台</title>
+  <link rel="stylesheet" href="/settings/providers.css">
+  <script defer src="/settings/providers.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/research">← 返回商品研究工作台</a>
+      <h1>API 接口设置</h1>
+      <p>密钥由后端保存。留空可保留已保存的密钥，服务器环境变量优先生效。</p>
+    </header>
+    <p id="load-status" role="status">正在读取配置…</p>
+    <noscript><p>请打开 JavaScript 以管理接口配置。</p></noscript>
+    <form class="provider" data-provider="llm" autocomplete="off">
+      <h2>分析模型</h2>
+      <p class="description">为研究分析、语义清洗和工作台问答配置模型。可选 DeepSeek 或支持 Chat Completions JSON 输出的企业接口。</p>
+      <fieldset disabled>
+        <label for="llm-provider">供应商</label>
+        <select id="llm-provider" name="provider">
+          <option value="deepseek">DeepSeek</option>
+          <option value="openai-compatible">OpenAI 兼容接口</option>
+        </select>
+        <label for="llm-base">接口根地址</label>
+        <input id="llm-base" name="base_url" type="url" required spellcheck="false" value="https://api.deepseek.com">
+        <label for="llm-model">模型名称</label>
+        <input id="llm-model" name="model" type="text" required maxlength="100" spellcheck="false" value="deepseek-chat">
+        <label for="llm-key">API Key</label>
+        <input id="llm-key" name="api_key" type="password" autocomplete="new-password" maxlength="4096" spellcheck="false">
+        <p class="credential" aria-live="polite"></p>
+        <div class="actions">
+          <button type="submit">保存</button>
+          <button type="button" data-action="test">测试已保存配置</button>
+          <button type="button" data-action="clear">清除本地密钥</button>
+        </div>
+      </fieldset>
+      <p class="feedback" role="status"></p>
+    </form>
+    <form class="provider" data-provider="tikhub" autocomplete="off">
+      <h2>TikHub 社媒</h2>
+      <p class="description">供在线研究中的 TikHub 社媒评论适配器使用。测试时仅查询凭据对应的账户状态。</p>
+      <fieldset disabled>
+        <label for="tikhub-key">API Key</label>
+        <input id="tikhub-key" name="api_key" type="password" autocomplete="new-password" maxlength="4096" spellcheck="false">
+        <p class="credential" aria-live="polite"></p>
+        <div class="actions">
+          <button type="submit">保存</button>
+          <button type="button" data-action="test">测试已保存配置</button>
+          <button type="button" data-action="clear">清除本地密钥</button>
+        </div>
+      </fieldset>
+      <p class="feedback" role="status"></p>
+    </form>
+    <form class="provider" data-provider="apify" autocomplete="off">
+      <h2>Apify 电商</h2>
+      <p class="description">为电商采集的 Zen Studio Actor 提供凭据。测试时仅查询账户状态。</p>
+      <fieldset disabled>
+        <label for="apify-token">API Token</label>
+        <input id="apify-token" name="api_token" type="password" autocomplete="new-password" maxlength="4096" spellcheck="false">
+        <label for="apify-budget">单次 Actor 任务费用上限（美元）</label>
+        <input id="apify-budget" name="max_total_charge_usd" type="number" min="0.01" max="5" step="any" value="0.5" required>
+        <p class="credential" aria-live="polite"></p>
+        <div class="actions">
+          <button type="submit">保存</button>
+          <button type="button" data-action="test">测试已保存配置</button>
+          <button type="button" data-action="clear">清除本地密钥</button>
+        </div>
+      </fieldset>
+      <p class="feedback" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

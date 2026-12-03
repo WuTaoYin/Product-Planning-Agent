@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "purpose": "small-scale non-commercial competition research",
+  "default_platforms": [
+    "jd",
+    "taobao",
+    "tmall",
+    "douyin",
+    "bilibili",
+    "xiaohongshu",
+    "weibo"
+  ],
+  "default_limits": {
+    "keywords": 2,
+    "items_per_keyword": 5,
+    "comments_per_item": 5000,
+    "timeout_seconds": 240
+  },
+  "repositories": [
+    {
+      "id": "cn-scraper-mcp",
+      "repo": "goesByhc/cn-scraper-mcp",
+      "commit": "f878f78f844ea55b48bdc39166ce96a07c7b8939",
+      "license": "MIT",
+      "role": "primary platform engines",
+      "runtime": [
+        "curl_cffi>=0.7,<1",
+        "websockets>=13,<17"
+      ]
+    },
+    {
+      "id": "MediaCrawler",
+      "repo": "NanmiCoder/MediaCrawler",
+      "commit": "306ab4ca26c0e44fb87ede0e40e98748752815a6",
+      "license": "NON-COMMERCIAL LEARNING LICENSE 1.1",
+      "role": "optional social crawler; manual login; native export import supported",
+      "runtime": []
+    },
+    {
+      "id": "bilibili-ai-subtitle",
+      "repo": "ccBilly-aipm/bilibili-ai-subtitle",
+      "commit": "2898964d19d7923908b4dc1f9c2623d50f79ce9f",
+      "license": "MIT",
+      "role": "evaluated subtitle fallback; NOT native video summary and NOT automatically enabled",
+      "runtime": []
+    }
+  ],
+  "evaluated_candidates": [
+    {
+      "id": "taobao-review-playwright",
+      "repo": "l010306/taobao-review-playwright",
+      "commit": "ed5d17bcc42877d7e41a35ddd25df3b3e9a3e832",
+      "license": "MIT",
+      "status": "source_reviewed_export_adapter_and_bounded_live_wrapper",
+      "import_dependencies": [
+        "playwright",
+        "pandas",
+        "tqdm"
+      ],
+      "limitations": "需人工完整storage_state；原实现用户+前15字去重过粗，包装器保留原始行。2026-11-09已登录同商品单次复测：移除重复导航后0评论，固定评价选择器未显示；未声称评价采集通过。"
+    },
+    {
+      "id": "douyin-mall-comments",
+      "repo": "yufeiyang111/douyin-mall-comments",
+      "commit": "29f6322dda6d064db60271e4c375e4bb28e02d4a",
+      "license": "MIT",
+      "status": "source_reviewed_export_adapter_and_manual_popup_extractor",
+      "import_dependencies": [
+        "playwright"
+      ],
+      "limitations": "商城商品评价区别于视频评论；只读人工已打开商品评价弹窗，自动跳转小黄车等操作不启用。"
+    },
+    {
+      "id": "jingdong-scraper",
+      "repo": "yxforever666gh/jingdong-scraper",
+      "commit": "e0c606d1f4d44d37c69152e7e0943336f72c0ccb",
+      "license": "MIT",
+      "status": "source_reviewed_visible_dom_wrapper_and_readonly_export_adapter",
+      "import_dependencies": [
+        "playwright"
+      ],
+      "limitations": "复用固定纯解析器与可见评价DOM选择器，由本项目jd_native受控读取；原工具完整Playwright CLI/被动网络监视器未部署。当前真实小样本1商品4评论，需人工就绪的专用CDP；JSONL/SQLite只读导入仍保留，不能外推全量或长期稳定。"
+    },
+    {
+      "id": "redbooks",
+      "repo": "xiaofuqing13/redbooks",
+      "commit": "54f082da2c4e21ab898a7f6355fffa574cc01632",
+      "license": "README MIT badge; no LICENSE in pinned tree",
+      "status": "metadata_readme_review_only_license_missing_no_code_adoption",
+      "import_dependencies": [
+        "DrissionPage",
+        "customtkinter"
+      ],
+      "limitations": "固定提交无LICENSE，README徽章不足以证明许可；不复制执行主程序。已由MIT主适配器覆盖小红书。"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "taobao",
+      "name": "淘宝",
+      "channel": "ecommerce",
+      "adapter": "zen-studio",
+      "engine": null,
+      "login_required": false,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "note": "商品搜索、详情及已审核商品评价统一走 Zen Studio Apify Actor；无需本地登录会话。价格为平台展示参考价，评论数量与完整性以云端回执为准。",
+      "comment_adapter": "zen-studio",
+      "legacy_engine": "taobao.TaobaoEngine"
+    },
+    {
+      "id": "tmall",
+      "name": "天猫",
+      "channel": "ecommerce",
+      "adapter": "zen-studio",
+      "engine": null,
+      "login_required": false,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "session_alias": "taobao",
+      "note": "独立天猫来源，Zen Studio 搜索开启 tmallOnly 并校验商品域名；详情和评价走同一云端适配器，不混入淘宝商品。",
+      "comment_adapter": "zen-studio",
+      "legacy_engine": "taobao.TaobaoEngine"
+    },
+    {
+      "id": "jd",
+      "name": "京东",
+      "channel": "ecommerce",
+      "adapter": "zen-studio",
+      "engine": null,
+      "login_required": false,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "note": "搜索与商品评价走 Zen Studio 京东 Actor；评价通过精确 SKU 搜索且严格校验同一商品。未匹配 SKU 或上游未提供评价时明确报告，不借用其他商品评论。",
+      "comment_adapter": "zen-studio",
+      "legacy_engine": "jd.JDEngine"
+    },
+    {
+      "id": "pdd",
+      "name": "拼多多",
+      "channel": "ecommerce",
+      "adapter": "cn-scraper-mcp",
+      "engine": "pdd.PDDEngine",
+      "login_required": true,
+      "search": true,
+      "comments": false,
+      "native_summary": false,
+      "note": "上游不推荐，严格限流；只在显式启用且浏览器已就绪时小样本试验。"
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "channel": "social_video",
+      "adapter": "cn-scraper-mcp",
+      "engine": "douyin.DouyinEngine",
+      "comment_adapter": "douyin-visible",
+      "login_required": true,
+      "search": true,
+      "comments": true,
+      "native_summary": "visible_official_ui",
+      "note": "搜索和官方内容读取沿用专用登录CDP；评论复用本地 douyin-comments Skill 的官方可见页面读取器，经真实父内容审核后每作品最多100条一级评论，保留原文和来源，不调用TikHub或签名API；楼中楼仅支持已有JSON导入。"
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "channel": "social_video",
+      "adapter": "cn-scraper-mcp",
+      "engine": "bilibili.BilibiliEngine",
+      "comment_adapter": "bilibili-wbi-free",
+      "login_required": true,
+      "search": true,
+      "comments": true,
+      "native_summary": "public_endpoint_probe",
+      "note": "搜索和发布内容读取沿用原适配器；评论使用本地免费官方 WBI 分页读取一级评论及楼中楼回复。需有效 B 站会话；仍经过 DeepSeek 内容相关性关卡，不调用 TikHub。"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "channel": "social",
+      "adapter": "cn-scraper-mcp",
+      "engine": "xiaohongshu.XiaohongshuEngine",
+      "comment_adapter": "xiaohongshu-visible-cdp",
+      "login_required": true,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "note": "搜索和笔记内容读取沿用原适配器；评论使用本地免费可见页面读取，最多100条一级评论，不含楼中楼回复；仍经过 DeepSeek 内容相关性关卡，不调用 TikHub。"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "channel": "social",
+      "adapter": "cn-scraper-mcp",
+      "engine": "weibo.WeiboEngine",
+      "comment_adapter": "tikhub",
+      "login_required": true,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "note": "搜索和原帖内容读取沿用原适配器；评论由 TikHub API 分页读取，并继续经过 DeepSeek 内容相关性关卡。"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "channel": "social",
+      "adapter": "cn-scraper-mcp",
+      "engine": "zhihu.ZhihuEngine",
+      "login_required": true,
+      "search": true,
+      "comments": true,
+      "native_summary": false,
+      "note": "需登录 Cookie；回答正文/评论按原始证据处理。"
+    },
+    {
+      "id": "kuaishou",
+      "name": "快手",
+      "channel": "social_video",
+      "adapter": "MediaCrawler",
+      "engine": null,
+      "login_required": true,
+      "search": false,
+      "comments": true,
+      "native_summary": "manual_import",
+      "note": "MediaCrawler 已固定版本下载；暂通过其导出的 JSON/CSV 接入，未声称本机自动采集通过。"
+    }
+  ]
+}

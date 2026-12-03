@@ -1,0 +1,116 @@
+@font-face {
+  font-family:"Workbench Inter";
+  src:url("/chat-assets/workbench-fonts/inter.woff2") format("woff2");
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:"Workbench Noto Sans SC";
+  src:url("/chat-assets/workbench-fonts/noto-sans-sc.woff2") format("woff2");
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+}
+
+html[data-ui-surface="research"] {
+  --ui-font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Workbench Inter","PingFang SC","Workbench Noto Sans SC","Segoe UI","Microsoft YaHei",sans-serif;
+}
+
+/* A quiet four-step type scale for the research workbench. */
+body[data-ui-surface="research"].ui-journey-ready {
+  --type-number:28px;
+  --type-title:20px;
+  --type-body:14px;
+  --type-meta:12px;
+}
+
+/* Keep the system-font reset, but avoid applying text metrics to icon geometry. */
+body[data-ui-surface="research"].ui-journey-ready :where(:not(svg,svg *,input[type="checkbox"],input[type="radio"],.ui-logo-mark,.ui-nav-icon,.ui-nav-icon *, .chat-icon,.chat-icon *, .katex,.katex *)) {
+  font-family:var(--ui-font-sans)!important;
+  font-style:normal!important;
+  letter-spacing:0!important;
+  text-transform:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(:not(svg,svg *,input[type="checkbox"],input[type="radio"],.ui-logo-mark,.ui-nav-icon,.ui-nav-icon *, .chat-icon,.chat-icon *)) {
+  font-size:var(--type-body)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(h1,h2,h3,h4,h5,h6,.ui-journey-title,.chat-empty h3,.chat-no-run h3) {
+  font-size:var(--type-title)!important;
+  line-height:1.4;
+  font-weight:600;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(label,small,.subtle,.hint-line,.ui-journey-eyebrow,.eyebrow,.ui-channel>label,.ui-nav-label,.ui-nav-status,.ui-nav-tag,.ui-stage-state,.ui-quality-state,.ui-logo small,.ui-workspace-label,.ui-current-product,.ui-stat-strip span,.ui-stat-strip small,.metrics span,.ui-project-trigger,.ui-project-trigger>span,.ui-project-option,.ui-project-context>details>summary,.ui-project-context select,.ui-run-nav-menu>summary,.ui-run-nav-status,.chat-activity,.chat-message-head,.chat-message-role,.chat-block-note,.chat-block-source,.chat-source-details,.chat-evidence-id,.chat-tool-status,.ui-collection-route-detail,.ui-collection-route-feedback,.ui-collection-route-option small) {
+  font-size:var(--type-meta)!important;
+  line-height:1.55;
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-primary-track .ui-nav-status {
+  font-size:var(--type-meta)!important;
+}
+
+/* Chat chrome is metadata; larger message text must not enlarge its footers. */
+body[data-ui-surface="research"].ui-journey-ready .research-chat :where(.chat-footer-note,.chat-sidebar-note,.chat-composer-help,.chat-activity,.chat-message-status,.chat-message-head time,.chat-code-bar,.chat-evidence-id,.chat-tool-status,.chat-permission-heading,.chat-permission-toggle,.chat-permission-toggle>span,.chat-permission-option small,.chat-permission-caret,.chat-attachment-chip,.chat-attachment-chip>span) {
+  font-size:var(--type-meta)!important;
+  line-height:1.55;
+}
+
+body[data-ui-surface="research"].ui-journey-ready #ui-deep-progress>.card>h2 {
+  font-size:var(--type-title)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-stat-strip>[data-ui-metric-kind="number"]>strong,
+body[data-ui-surface="research"].ui-journey-ready .ui-quality-summary strong,
+body[data-ui-surface="research"].ui-journey-ready .metrics>.metric>b {
+  font-size:var(--type-number)!important;
+  font-variant-numeric:tabular-nums;
+  line-height:1.2;
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-stat-strip>[data-ui-metric-kind="text"]>strong,
+body[data-ui-surface="research"].ui-journey-ready .metrics>.metric>strong,
+body[data-ui-surface="research"].ui-journey-ready .metrics>[data-ui-metric-kind="text"]>b {
+  font-family:var(--ui-font-sans)!important;
+  font-size:var(--type-body)!important;
+  line-height:1.45;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(.chat-markdown,.chat-markdown p,.chat-markdown li,.chat-markdown blockquote,.chat-markdown td,.chat-markdown th,.chat-block-action p) {
+  font-size:var(--type-body)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(.chat-markdown h1,.chat-markdown h2,.chat-markdown h3,.chat-markdown h4) {
+  font-size:var(--type-title)!important;
+  line-height:1.45;
+  font-weight:600;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :where(.ui-run-nav-menu>summary::after,.ui-deep-disclosure>summary::after,.chat-tool-summary::after,.chat-source-details>summary::after,#stages .ui-execution-stage>summary::after,#ui-decision-overview .ui-ranking-table td::before) {
+  font-size:var(--type-meta)!important;
+}
+
+/* Code is semantic content, not a decorative UI type style. */
+body[data-ui-surface="research"].ui-journey-ready :where(pre,pre *,code,code *,kbd,samp,.log) {
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace!important;
+}
+body[data-ui-surface="research"].ui-journey-ready :where(pre,pre *,code,code *,kbd,samp,.log,.ui-design-json,.ui-design-prompt) {
+  font-size:var(--type-meta)!important;
+}
+
+/* Collection route names are headings semantically but labels visually. */
+body[data-ui-surface="research"].ui-journey-ready .ui-collection-route-group>h3 {
+  font-size:var(--type-meta)!important;
+}
+
+@media(max-width:760px) {
+  body[data-ui-surface="research"].ui-journey-ready {
+    --type-number:28px;
+    --type-title:20px;
+    --type-body:16px;
+    --type-meta:12px;
+  }
+}

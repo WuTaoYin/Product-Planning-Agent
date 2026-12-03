@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "registry_origin": "public_reference_methods",
+  "sources": [
+    {
+      "id": "method:qfd",
+      "title": "ISO 16355-1:2021 — Quality function deployment: General principles",
+      "publisher": "ISO",
+      "url": "https://www.iso.org/standard/74103.html",
+      "version": "2021",
+      "source_kind": "method_reference",
+      "read_scope": "public_catalogue_summary_only",
+      "application": "将消费者原声转为可追溯需求和技术要求；本模块不引用未取得的完整条款。",
+      "product_compliance_status": "not_assessed"
+    },
+    {
+      "id": "method:fmea",
+      "title": "IEC 60812:2018 — Failure modes and effects analysis (FMEA and FMECA)",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/26359",
+      "version": "2018",
+      "source_kind": "method_reference",
+      "read_scope": "public_catalogue_summary_only",
+      "application": "登记潜在失效、影响、原因、控制和验证任务；没有试验数据时不生成实测发生度或风险分数。",
+      "product_compliance_status": "not_assessed"
+    },
+    {
+      "id": "method:dfma",
+      "title": "Design for Manufacture & Assembly",
+      "publisher": "Siemens",
+      "url": "https://www.siemens.com/en-us/technology/design-for-manufacturing-assembly-dfma/",
+      "version": null,
+      "source_kind": "engineering_method_reference",
+      "read_scope": "public_method_overview",
+      "application": "检查候选材料、结构、制造和装配的约束，形成待供应商及样品验证的问题清单。",
+      "product_compliance_status": "not_assessed"
+    },
+    {
+      "id": "method:double_diamond",
+      "title": "The Double Diamond",
+      "publisher": "Design Council",
+      "url": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/",
+      "version": null,
+      "source_kind": "design_framework",
+      "read_scope": "public_framework_overview",
+      "application": "组织探索、定义、开发和交付；不提供本项目评分权重或产品合格判据。",
+      "product_compliance_status": "not_assessed"
+    }
+  ]
+}

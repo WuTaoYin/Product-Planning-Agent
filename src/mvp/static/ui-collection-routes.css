@@ -1,0 +1,37 @@
+/* Match the existing pure-black workbench and its quiet glass controls. */
+body[data-ui-surface="research"] .ui-collection-routes { margin:0 0 22px; min-width:0; }
+body[data-ui-surface="research"] #ui-collection-routes-run { grid-column:1 / -1; }
+body[data-ui-surface="research"] .ui-collection-route-heading h2,
+body[data-ui-surface="research"] .ui-collection-route-heading h3 { margin:0 0 5px; font-size:18px; font-weight:600; }
+body[data-ui-surface="research"] .ui-collection-route-heading p { margin:0; font-size:12px; }
+body[data-ui-surface="research"] .ui-collection-route-tools { display:flex; flex-wrap:wrap; gap:8px; margin:17px 0 21px; }
+body[data-ui-surface="research"] .ui-collection-route-tools button { min-height:32px; padding:6px 11px; font-size:11px; }
+body[data-ui-surface="research"] .ui-collection-route-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+body[data-ui-surface="research"] .ui-collection-route-group { min-width:0; }
+body[data-ui-surface="research"] .ui-collection-route-group > h3 { margin:0 0 14px; color:var(--ui-text); font-size:12px; font-weight:500; }
+body[data-ui-surface="research"] .ui-collection-route-row { min-width:0; margin:0 0 14px; padding:0; border:0; }
+body[data-ui-surface="research"] .ui-collection-route-row legend { margin:0 0 7px; padding:0; color:var(--ui-muted); font-size:12px; }
+body[data-ui-surface="research"] .ui-collection-route-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+body[data-ui-surface="research"] .ui-collection-route-option { display:flex; align-items:center; gap:9px; min-width:0; padding:10px 11px; border:1px solid rgba(255,255,255,.12); border-radius:10px; background:rgba(255,255,255,.025); cursor:pointer; }
+body[data-ui-surface="research"] .ui-collection-route-option:has(input:checked) { border-color:rgba(255,255,255,.35); background:rgba(255,255,255,.075); }
+body[data-ui-surface="research"] .ui-collection-route-option:has(input:disabled) { cursor:default; }
+body[data-ui-surface="research"] .ui-collection-route-option:has(input:disabled:not(:checked)) { opacity:.45; }
+body[data-ui-surface="research"] .ui-collection-route-option:focus-within { outline:2px solid rgba(231,233,241,.6); outline-offset:3px; }
+body[data-ui-surface="research"] .ui-collection-route-option input[type="radio"] { flex:0 0 14px; width:14px; height:14px; padding:0; margin:0; }
+body[data-ui-surface="research"] .ui-collection-route-option > span { display:grid; gap:2px; min-width:0; }
+body[data-ui-surface="research"] .ui-collection-route-option strong { font-size:11px; line-height:1.5; font-weight:500; overflow-wrap:anywhere; }
+body[data-ui-surface="research"] .ui-collection-route-option small { color:var(--ui-faint); font-size:10px; line-height:1.5; }
+body[data-ui-surface="research"] .ui-collection-route-detail { min-height:28px; margin:6px 0 0; color:var(--ui-muted); font-size:10px; line-height:1.6; overflow-wrap:anywhere; }
+body[data-ui-surface="research"] .ui-collection-route-note { margin:4px 0 0; padding-top:15px; border-top:1px solid rgba(255,255,255,.08); color:var(--ui-faint); font-size:11px; line-height:1.8; }
+body[data-ui-surface="research"] .ui-collection-route-footer { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:15px; }
+body[data-ui-surface="research"] .ui-collection-route-feedback { flex:1 1 220px; margin:0; color:var(--ui-muted); font-size:11px; line-height:1.7; }
+body[data-ui-surface="research"] .ui-collection-route-feedback.is-error { color:var(--ui-red); }
+body[data-ui-surface="research"] #ui-collection-routes-draft { margin-top:22px; padding-top:18px; border-top:1px solid rgba(255,255,255,.1); }
+body[data-ui-surface="research"] #ui-collection-routes-draft .ui-collection-route-groups { grid-template-columns:minmax(0,1fr); gap:12px; }
+body[data-ui-surface="research"] #ui-collection-routes-draft .ui-collection-route-heading h3 { font-size:14px; }
+@media (max-width:760px) {
+  body[data-ui-surface="research"] .ui-collection-route-groups { grid-template-columns:minmax(0,1fr); gap:15px; }
+  body[data-ui-surface="research"] .ui-collection-route-option { min-height:52px; }
+  body[data-ui-surface="research"] .ui-collection-route-footer > button { flex:1 1 auto; }
+  body[data-ui-surface="research"] .ui-collection-route-feedback { flex-basis:100%; }
+}

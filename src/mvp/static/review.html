@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>评论星云 · 商品企划工作台</title>
+  <link rel="stylesheet" href="/static/review.css">
+  <script src="/static/review.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a id="research-link" href="/research">← 商品企划工作台</a></header>
+  <main>
+    <h1>评论星云</h1>
+    <form id="controls">
+      <label>研究任务<select id="run" required></select></label>
+      <label>研究波次<select id="wave"><option value="1">第一波</option><option value="2">第二波</option></select></label>
+      <label>视图<select id="view"><option value="analysis">已分析评论</option><option value="reference">导入的参考评论</option></select></label>
+      <button type="submit" class="primary">读取评论</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="result" hidden>
+      <div class="summary"><h2 id="subject"></h2><p id="provenance"></p></div>
+      <div class="workspace">
+        <section class="panel" aria-labelledby="topics-heading">
+          <h3 id="topics-heading">评论主题</h3>
+          <div id="topics" class="cloud"></div>
+          <p id="method" class="help"></p>
+        </section>
+        <section class="panel" aria-labelledby="evidence-heading">
+          <h3 id="evidence-heading">评论原文</h3>
+          <label>搜索当前评论<input id="query" type="search" maxlength="150" placeholder="评论内容、平台或证据编号"></label>
+          <p id="count" class="help" aria-live="polite"></p>
+          <ol id="quotes" class="quotes"></ol>
+          <button type="button" id="more" hidden>加载更多评论</button>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "version": "evidence_v2.0",
+  "provider": "evidence_v2",
+  "status": "evidence_review_with_pending_predictive_validation",
+  "wave1": {
+    "selection_policy": "evidence_candidate_review",
+    "composite_weights": null,
+    "composite_scores": false,
+    "sample_density_is_competition": false,
+    "unknown_sales_window_is_comparable": false
+  },
+  "wave2": {
+    "pain_method_version": "observed_parent_content_ordinal_v2",
+    "frequency_unit": "distinct_platform_native_parent_content",
+    "severity_aggregation": "ordinal_lower_upper_median_by_parent_then_across_parents",
+    "cross_platform_role": "evidence_status_not_weighted_score",
+    "pain_weights": null,
+    "price_band_role": "observed_distribution_and_unvalidated_hypothesis",
+    "price_currency_policy": "explicit_cny_rmb_or_renminbi_only_no_conversion",
+    "native_sku_policy": "merge_evidence_keep_conflicts_unassigned",
+    "price_weights": null
+  },
+  "predictive_validation": {
+    "project_three_signal_weights": "pending_linked_forward_outcomes",
+    "public_retail_backtest": "partial_external_baseline_not_project_weight_calibration"
+  },
+  "historical_policy": "preserve_saved_results_and_method_identity"
+}

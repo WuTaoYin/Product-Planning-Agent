@@ -1,0 +1,377 @@
+/* Keep the research workbench editorial and readable; leave galaxy rendering untouched. */
+body[data-ui-surface="research"].ui-galaxy-active { --ui-focus-ring:#c4cbd5; }
+
+html[data-ui-theme="light"] body[data-ui-surface="research"] {
+  --ui-bg:#fafafa;
+  --ui-text:#1c1c1e;
+  --ui-muted:#5f6068;
+  --ui-line:#e0e0e5;
+  --ui-green:#18553e;
+  --ui-focus-ring:#58626b;
+  --ui-card:#fff;
+  --ui-glass:rgba(252,252,253,.95);
+  --ui-control-fill:#fff;
+  --ui-control-hover:#f1f1f3;
+  --ui-control-border:var(--ui-line);
+  --ui-header-control-fill:var(--ui-control-fill);
+  --ui-header-control-hover:var(--ui-control-hover);
+  --ui-header-control-border:var(--ui-control-border);
+  background-color:var(--ui-bg);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) {
+  --ui-accent:var(--ui-green,#18553e);
+  --ui-accent-hover:#22694d;
+  --ui-on-accent:#fff;
+  --ui-action-danger:#b91c1c;
+  --ui-copy:var(--ui-text);
+  --ui-support:var(--ui-muted);
+  --ui-quiet:#67686f;
+  --ui-surface:var(--ui-card);
+  --ui-surface-soft:var(--ui-control-hover);
+  --ui-edge:var(--ui-line);
+  --ui-lift:0 1px 2px rgba(0,0,0,.04);
+  --ui-control-shadow:none;
+  --ui-control-rim:none;
+  --ui-card-radius:24px;
+  --ui-form-radius:28px;
+  --ui-button-radius:16px;
+}
+
+html[data-ui-theme="dark"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) {
+  --ui-accent:#9ac8aa;
+  --ui-accent-hover:#b2d6bd;
+  --ui-on-accent:#101812;
+  --ui-action-danger:var(--ui-red);
+  --ui-copy:#e4e4e7;
+  --ui-support:#c4c4ca;
+  --ui-quiet:#a1a1aa;
+  --ui-surface:#111113;
+  --ui-surface-soft:#18181b;
+  --ui-edge:#303034;
+  --ui-lift:0 1px 2px rgba(0,0,0,.12);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main {
+  color:var(--ui-copy);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar.ui-top-navigation {
+  background:var(--ui-bg);
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar.ui-top-navigation {
+  border-bottom-color:var(--ui-line);
+  background:var(--ui-bg);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-primary-nav {
+  --ui-nav-idle-rgb:88,88,94;
+  --ui-nav-idle-strength:.65;
+  --ui-nav-completed-rgb:var(--ui-nav-idle-rgb);
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar :is(.ui-logo-mark,.ui-project-trigger,.ui-run-nav-menu > summary,.ui-utility-toggle,.ui-theme-toggle) {
+  border-color:var(--ui-line);
+  background-color:var(--ui-control-fill);
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar .ui-nav-label {
+  color:var(--ui-text)!important;
+  -webkit-text-fill-color:var(--ui-text)!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar .ui-nav-link[data-nav-state="error"] .ui-nav-label {
+  color:var(--ui-action-danger)!important;
+  -webkit-text-fill-color:var(--ui-action-danger)!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-sidebar #runStatus.warn {
+  color:var(--ui-support)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  .card,.ui-run-summary,.ui-empty-guidance,.ui-channel,
+  .ui-stage,.ui-metric,.metric,
+  .ui-concept-summary,.ui-discussion-cta,.ui-candidate-panel,.ui-evidence-chart,
+  .ui-survey-card,.ui-design-handoff,.ui-candidate-detail,.chat-composer,
+  .ui-source-disclosure,.ui-survey-preview,.ui-project-menu,
+  .ui-candidate-expand
+) {
+  border-color:var(--ui-edge)!important;
+  background:var(--ui-surface)!important;
+  box-shadow:var(--ui-lift)!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  color:var(--ui-copy);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  details,.detail,.ui-design-materials,.ui-design-prompt,.ui-design-json,
+  .ui-stage-disclosure,.ui-review-disclosure,.ui-result-home,.ui-stat-strip,
+  .ui-quality-summary,.ui-ranking-table,.ui-grid-settings
+) {
+  border-color:var(--ui-edge)!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  color:var(--ui-support);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(input[type=radio],input[type=checkbox],th) {
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  box-shadow:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.badge,.pill,.tag-todo,.badge-ok,.pill-ok,.badge-warn,.pill-warn,.badge.warn,.ui-run-nav-alert) {
+  border-color:var(--ui-edge)!important;
+  background:var(--ui-surface-soft)!important;
+  color:var(--ui-support)!important;
+  text-shadow:none!important;
+  box-shadow:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main .card .card {
+  border-color:transparent!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+
+html[data-ui-theme] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main #ui-design-handoff {
+  background:var(--ui-surface)!important;
+  border-color:var(--ui-edge)!important;
+  box-shadow:var(--ui-lift)!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready #ui-design-handoff .ui-design-material h4 {
+  font-size:var(--type-body)!important;
+  line-height:1.5;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea
+) {
+  border-color:var(--ui-edge)!important;
+  background:var(--ui-surface)!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  color:var(--ui-copy)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(input,select,textarea):focus {
+  border-color:var(--ui-support)!important;
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--ui-support) 15%,transparent)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.layout > main.main,.ui-step-actions) :is(
+  button,.btn,.btn-sec,.btn-ghost,.review-link
+):where(:not(.chat-suggestions button,.chat-message-head :is(.chat-copy-message,.chat-delete-turn),.ui-survey-actions > button,.wb-decision-word,.wb-decision-cloud-view)) {
+  border-color:var(--ui-edge)!important;
+  background:var(--ui-surface)!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  color:var(--ui-copy)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.layout > main.main,.ui-step-actions) :is(
+  button,.btn,.btn-sec,.btn-ghost,.review-link
+):is(:hover,:focus-visible):where(:not(:disabled,[aria-disabled="true"],.chat-suggestions button,.chat-message-head :is(.chat-copy-message,.chat-delete-turn),.ui-survey-actions > button,.wb-decision-word,.wb-decision-cloud-view)) {
+  border-color:var(--ui-quiet)!important;
+  background:var(--ui-surface-soft)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.layout > main.main,.ui-step-actions) :is(
+  .primary,#createRun,.ui-step-next,[data-ui-design-save],.chat-send
+) {
+  border-color:var(--ui-accent)!important;
+  background:var(--ui-accent)!important;
+  color:var(--ui-on-accent)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.layout > main.main,.ui-step-actions) :is(
+  .primary,#createRun,.ui-step-next,[data-ui-design-save],.chat-send
+):is(:hover,:focus-visible):where(:not(:disabled,[aria-disabled="true"])) {
+  background:var(--ui-accent-hover)!important;
+  border-color:var(--ui-accent-hover)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  button.danger,.btn.danger,.btn-danger,[data-variant="destructive"]
+) {
+  border-color:#dc2626!important;
+  background:#dc2626!important;
+  color:#fff!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  .ui-journey-head p,.ui-journey-subtitle,.ui-design-provenance,.ui-design-stage-status,
+  .ui-candidate-state,.ui-candidate-footer,.ui-evidence-chart p,.ui-stat-strip span,
+  .ui-quality-summary span,.ui-stage-state,.ui-channel p,.ui-quality-state,
+  .ui-concept-summary li,.ui-design-steps p,.ui-design-material p,.ui-design-conflicts p,
+  .ui-survey-card p,.ui-survey-card small,.ui-run-nav-status
+) {
+  color:var(--ui-support)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  .ui-nav-label,.ui-nav-status,.ui-nav-tag,.ui-stage-state,.ui-quality-state,
+  .ui-design-stage-status,.ui-candidate-state
+) {
+  color:var(--ui-quiet)!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  .ui-design-conflicts,.notice.error,.chat-error
+) {
+  color:#991b1b!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main .ui-stat-strip strong {
+  color:var(--ui-copy)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(
+  .ui-journey-eyebrow,.eyebrow,.ui-channel>label,.ui-quality-state,
+  .ui-stage-state,.ui-design-provenance,.ui-design-stage-status
+) {
+  text-transform:none!important;
+  font-style:normal!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(
+  .ui-project-list,.ui-project-create-menu,.ui-run-nav-panel,.ui-utility-panel,
+  .ui-stage-report-dialog,.ui-files-dialog,.chat-modal,.chat-permission-menu
+) {
+  border-color:var(--ui-edge)!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.16)!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(
+  .ui-project-list,.ui-project-create-menu,.ui-run-nav-panel,.ui-utility-panel,
+  .ui-stage-report-dialog,.ui-files-dialog,.chat-modal,.chat-permission-menu
+) { background:var(--ui-surface)!important; }
+
+/* Popups are portaled to body, outside the main content's control rules. */
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(
+  .ui-project-list,.ui-project-create-menu,.ui-run-nav-panel,.ui-utility-panel,
+  .ui-stage-report-dialog,.ui-files-dialog,.chat-modal,.chat-permission-menu
+) :is(input,button,select,textarea):where(:not(.ui-survey-actions > button,.ui-files-dialog-head > button)) {
+  background:var(--ui-surface)!important;
+  color:var(--ui-copy)!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  box-shadow:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-run-nav-actions,.ui-stage-report-actions,.ui-project-create-menu) > button {
+  border-color:var(--ui-edge);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-run-nav-actions,.ui-stage-report-actions,.ui-project-create-menu,.ui-project-list) > button:is(:hover,:focus-visible):where(:not(:disabled)) {
+  background:var(--ui-surface-soft)!important;
+  border-color:var(--ui-quiet);
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-project-list > .ui-project-option[aria-selected="true"] {
+  background:color-mix(in srgb,var(--ui-accent) 12%,var(--ui-surface))!important;
+  border-color:color-mix(in srgb,var(--ui-accent) 30%,var(--ui-edge));
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-run-nav-actions > button.danger {
+  color:var(--ui-action-danger)!important;
+  border-color:color-mix(in srgb,var(--ui-action-danger) 35%,var(--ui-edge));
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-run-nav-actions > button.danger:is(:hover,:focus-visible):where(:not(:disabled)) {
+  background:color-mix(in srgb,var(--ui-action-danger) 8%,var(--ui-surface))!important;
+  border-color:var(--ui-action-danger);
+}
+
+/* Keep status semantics in the navigation rim and its compact status mark only. */
+html[data-ui-theme] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-primary-nav .ui-nav-link[data-nav-state="completed"] :is(.ui-nav-label,.ui-nav-status,.ui-nav-icon) {
+  color:var(--ui-copy)!important;
+  -webkit-text-fill-color:var(--ui-copy)!important;
+  background:none!important;
+  animation:none!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main .ui-chart-track>i {
+  background:var(--ui-accent)!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(input,textarea)::placeholder {
+  color:var(--ui-quiet)!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-primary-nav .ui-nav-link[data-nav-state="working"] .ui-nav-label {
+  color:var(--ui-copy)!important;
+  -webkit-text-fill-color:var(--ui-copy)!important;
+}
+
+@media(max-width:700px) {
+  body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .layout > main.main :is(.ui-design-handoff,.ui-concept-summary,.ui-candidate-panel) {
+    min-width:0;
+  }
+}
+
+/* Keep actual cards and framed panels distinct from the flat section bands. */
+body[data-ui-surface="research"].ui-journey-ready :is(
+  .card,.ui-channel,.ui-collection-route-option,.ui-execution-stage,
+  .scope-option,.ui-evidence-disclosure,.ui-candidate-detail,.ui-design-handoff,
+  .ui-survey-card,.ui-run-summary,.ui-evidence-chart,.ui-candidate-panel,
+  .ui-concept-summary,.ui-discussion-cta,.ui-empty-guidance,
+  .ui-project-list,.ui-project-create-menu,.ui-run-nav-panel,.ui-utility-panel,
+  .ui-stage-report-dialog,.ui-files-dialog,.chat-composer,.chat-modal,.chat-permission-menu,
+  .wb-collection-card,.wb-collection-analysis,.wb-platform-breakdown,.wb-commerce-comparisons,
+  .wb-collection-dialog,.wb-category-options,.wb-collection-breakdown,
+  .wb-decision-lead,.wb-decision-panel,.wb-decision-words
+) {
+  corner-shape:var(--ui-card-corner,superellipse(1.15))!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-channel-grid > .ui-channel {
+  padding:18px 20px;
+  border-radius:var(--ui-card-radius, 24px);
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-collection-route-option {
+  border-radius:14px;
+}
+
+body[data-ui-surface="research"].ui-journey-ready .ui-brief-form :is(
+  input:not([type=checkbox],[type=radio],[type=file],[type=hidden]),select,textarea,#createRun
+) {
+  border-radius:var(--ui-button-radius, 16px);
+  corner-shape:squircle;
+}
+
+/* Match the hover light to the card's outline. */
+body[data-ui-surface="research"].ui-journey-ready .ui-channel-grid > .ui-channel::before {
+  corner-shape:inherit;
+}
+
+/* Shared geometry takes precedence over the older component and theme radii. */
+body[data-ui-surface="research"].ui-journey-ready :is(
+  button,[role="button"],.btn,.btn-sec,.btn-ghost,.review-link,.ui-survey-link,.wb-export,summary,
+  input:not([type="checkbox"],[type="radio"],[type="file"],[type="range"],[type="hidden"]),
+  select,textarea,.wb-platforms input + span,.wb-decision-cloud-key
+):not(:where(
+  .ui-primary-nav :is(.ui-nav-link,.ui-nav-drop),.ui-step-next,.ui-step-previous,
+  .chat-history-backdrop
+)) {
+  border-radius:var(--ui-action-radius,10px)!important;
+  corner-shape:var(--ui-action-corner,superellipse(1.15))!important;
+}
+
+body[data-ui-surface="research"].ui-journey-ready :is(
+  .wb-platforms input + span,.wb-decision-cloud-key,.chat-copy-message,.chat-delete-turn
+) { border-radius:var(--ui-chip-radius,8px)!important; }

@@ -1,0 +1,689 @@
+/* Light theme overrides for the shared workbench shell and its legacy pages. */
+body[data-ui-surface] .ui-navigation-actions .ui-theme-toggle {
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:36px;
+  min-height:36px;
+  padding:0;
+  border-radius:50%;
+}
+body[data-ui-surface] .ui-navigation-actions .ui-theme-toggle svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+
+html[data-ui-theme="light"] {
+  color-scheme:light;
+  --ui-bg:#ffffff;
+  --ui-text:#09090b;
+  --ui-focus-ring:#52525b;
+  --ui-muted:#71717a;
+  --ui-faint:#a1a1aa;
+  --ui-line:#e4e4e7;
+  --ui-glass:rgba(255,255,255,.94);
+  --ui-hover:#f4f4f5;
+  --ui-shadow:0 1px 2px rgba(0,0,0,.05);
+  --ui-green:#14532d;
+  --ui-amber:#a16207;
+  --ui-red:#e5484d;
+  --ui-scroll-thumb:rgba(9,9,11,.20);
+  --ui-scroll-thumb-hover:rgba(9,9,11,.34);
+  --ui-control-fill:#ffffff;
+  --ui-control-hover:#f4f4f5;
+  --ui-control-border:#e4e4e7;
+  --ui-control-rim:none;
+  --ui-control-shadow:0 1px 2px rgba(0,0,0,.04);
+  background:var(--ui-bg);
+  transition:background-color 520ms cubic-bezier(.22,1,.36,1);
+}
+
+html[data-ui-theme="light"] body[data-ui-surface] {
+  color:var(--ui-text);
+  transition:background-color 520ms cubic-bezier(.22,1,.36,1);
+  --ui-navy:var(--ui-text);
+  --ui-blue:#09090b;
+  --blue:#09090b;
+  --blue-l:#f4f4f5;
+  --ui-paper:#ffffff;
+  --ui-card:#ffffff;
+  --ui-teal:#27272a;
+  --teal:#27272a;
+  --ui-header-control-border:#e4e4e7;
+  --ui-header-control-fill:#ffffff;
+  --ui-header-control-hover:#f4f4f5;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface] :is(button,.btn,.btn-sec,.btn-ghost,.review-link) {
+  border-color:var(--ui-control-border);
+  background-color:#f4f4f5;
+  color:var(--ui-text);
+  box-shadow:inset 0 1px rgba(255,255,255,.72),0 3px 10px rgba(0,0,0,.04);
+  -webkit-backdrop-filter:blur(18px) saturate(115%);
+  backdrop-filter:blur(18px) saturate(115%);
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(button,.btn,.btn-sec,.btn-ghost,.review-link):is(:hover,:focus-visible) {
+  border-color:#d4d4d8;
+  background-color:#e4e4e7;
+  color:#09090b;
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(.primary,.btn:not(.btn-sec)) {
+  border-color:#09090b;
+  background:#09090b;
+  color:#ffffff;
+  box-shadow:none;
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(.primary,.btn:not(.btn-sec)):is(:hover,:focus-visible) {
+  border-color:#27272a;
+  background:#27272a;
+  color:#ffffff;
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(button.primary,.btn.primary,button.danger,.btn.danger,.btn-danger,button[data-variant="destructive"],[data-variant="destructive"]) {
+  border-color:#e5484d;
+  background:#e5484d;
+  color:#ffffff;
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(button.primary,.btn.primary,button.danger,.btn.danger,.btn-danger,button[data-variant="destructive"],[data-variant="destructive"]):is(:hover,:focus-visible) {
+  border-color:#dc2626;
+  background:#dc2626;
+  color:#ffffff;
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(input,select,textarea) {
+  border-color:#e4e4e7;
+  background:#ffffff;
+  color:#09090b;
+  box-shadow:0 1px 2px rgba(0,0,0,.025);
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(input,textarea)::placeholder { color:#a1a1aa; }
+html[data-ui-theme="light"] body[data-ui-surface] option { color:#09090b; background:#ffffff; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(input,select,textarea):focus { border-color:#a1a1aa; box-shadow:0 0 0 3px rgba(9,9,11,.08); }
+html[data-ui-theme="light"] body[data-ui-surface] input[type=checkbox],
+html[data-ui-theme="light"] body[data-ui-surface] input[type=radio] { accent-color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface] a { color:#27272a; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.card,.opp-card,.metric-card,.todo-page,.ui-grid-settings,.ui-survey-card,.ui-files-dialog) {
+  border-color:#e4e4e7;
+  background:#ffffff;
+  color:var(--ui-text);
+  box-shadow:0 14px 38px rgba(0,0,0,.065),inset 0 1px rgba(255,255,255,.78);
+  -webkit-backdrop-filter:blur(26px) saturate(116%);
+  backdrop-filter:blur(26px) saturate(116%);
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(.page-title,.card h3,.brand,.metric-card .mc-title,.node .nname,.ui-stat-strip strong,.ui-journey-head h2,.ui-channel > strong,.ui-empty-guidance h3,.ui-quality-summary strong) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.page-desc,.subtle,.hint-line,.rank-meta,.mc-note,.metric .label,.metric .sub,.ui-journey-subtitle,.ui-channel > p,.ui-stat-strip small,.ui-quality-summary span) { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.badge,.pill,.tag-todo) { border-color:#e4e4e7; background:#f4f4f5; color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.badge-ok,.pill-ok) { border-color:rgba(20,83,45,.22); background:rgba(20,83,45,.07); color:var(--ui-green); }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.badge-warn,.pill-warn,.badge.warn) { border-color:rgba(140,100,40,.22); background:rgba(140,100,40,.075); color:#a16207; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.badge.bad,.notice.error,.danger) { border-color:rgba(229,72,77,.22); background:rgba(229,72,77,.08); color:#dc2626; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.alert,.notice,.detail,.ui-source-disclosure,.ui-empty-guidance,.ui-channel,.ui-result-home) {
+  border-color:#e4e4e7;
+  background:#fafafa;
+  color:#52525b;
+  box-shadow:0 1px 2px rgba(0,0,0,.025);
+}
+html[data-ui-theme="light"] body[data-ui-surface] :is(th,td) { border-color:#e4e4e7; color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface] th { background:#f4f4f5; color:#18181b; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(tr:nth-child(even) td,tbody tr:hover td) { background:#fafafa; }
+html[data-ui-theme="light"] body[data-ui-surface] table { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface] :is(.table-scroll,.ui-table-wrap,.ui-ranking-table) { border-color:#e4e4e7; }
+html[data-ui-theme="light"] .ui-grid-canvas { filter:none; opacity:1; transition:opacity 520ms cubic-bezier(.22,1,.36,1); }
+
+html[data-ui-theme="light"] .ui-sidebar.ui-top-navigation {
+  border-bottom-color:rgba(9,9,11,.12);
+  background:rgba(255,255,255,.78);
+  -webkit-backdrop-filter:blur(24px) saturate(122%);
+  backdrop-filter:blur(24px) saturate(122%);
+}
+html[data-ui-theme="light"] .ui-logo,
+html[data-ui-theme="light"] body[data-ui-surface] .ui-galaxy-link { color:#18181b!important; }
+html[data-ui-theme="light"] .ui-logo-mark { border-color:rgba(9,9,11,.15); color:#18181b; }
+html[data-ui-theme="light"] .ui-logo small,
+html[data-ui-theme="light"] .ui-nav-tag { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-primary-nav .ui-nav-link { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-primary-nav .ui-nav-link:hover,
+html[data-ui-theme="light"] body[data-ui-surface] .ui-primary-nav .ui-nav-link[aria-current="page"] { color:#09090b; }
+html[data-ui-theme="light"] .ui-primary-nav .ui-nav-status { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-navigation-actions .ui-theme-toggle {
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:36px;
+  min-height:36px;
+  padding:0;
+  border-radius:50%;
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-theme-toggle svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+html[data-ui-theme="light"] .ui-utility-panel {
+  border-color:rgba(9,9,11,.15);
+  background:rgba(255,255,255,.94);
+  color:#09090b;
+  box-shadow:0 18px 48px rgba(9,9,11,.14),inset 0 1px rgba(255,255,255,.78);
+  -webkit-backdrop-filter:blur(28px) saturate(125%);
+  backdrop-filter:blur(28px) saturate(125%);
+}
+html[data-ui-theme="light"] .ui-nav-group + .ui-nav-group { border-top-color:rgba(9,9,11,.11); }
+html[data-ui-theme="light"] .ui-nav-group-title { color:#71717a; }
+html[data-ui-theme="light"] .ui-utility-panel .ui-nav-link[aria-current=page] { color:#09090b; box-shadow:inset 1px 0 rgba(9,9,11,.45); }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .topbar { border-color:rgba(9,9,11,.13); background:rgba(255,255,255,.34); }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .brand,
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .proj-box select { color:#18181b; }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .page-title { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .kpi .num { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .kpi .label,
+html[data-ui-theme="light"] body[data-ui-surface=analysis] .kpi .sub { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,td)[style*='background:#f'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,td)[style*='background: #f'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,td)[style*='background:white'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,td)[style*='background:#e'] { background:rgba(255,255,255,.52)!important; }
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,b,strong,h3,td)[style*='color:#1'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,b,strong,h3,td)[style*='color:#2'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,b,strong,h3,td)[style*='color:#3'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,b,strong,h3,td)[style*='color:#4'],
+html[data-ui-theme="light"] body[data-ui-surface=analysis] :is(div,span,p,b,strong,h3,td)[style*='color:#5'] { color:#27272a!important; }
+
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.layout>.side>.card,.route>div,.stage,.cloud-wrap,.metric,.ui-grid-settings,.ui-survey-card,.ui-files-dialog,.ui-project-create-menu,.ui-project-menu,.ui-candidate-panel,.ui-candidate-detail,.ui-stage-report-dialog) {
+  border-color:rgba(9,9,11,.14);
+  background:rgba(255,255,255,.58);
+  color:#09090b;
+  box-shadow:0 12px 34px rgba(9,9,11,.065),inset 0 1px rgba(255,255,255,.78);
+}
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.route>div,.stage,.ui-channel,.ui-ranking-table,.ui-candidate-panel) :is(h2,h3,strong,b,th) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.route>div,.stage,.ui-channel,.ui-candidate-panel) :is(p,small,span,.message,.subtle) { color:#52525b; }
+
+/* The journey shell keeps its dark-canvas text colors in ui-journey.css.
+   Override those fixed values only on the light, non-galaxy research surface
+   so the setup/brief page remains readable without changing the black galaxy. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-journey-head p,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-step-position,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-journey-status {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-step-message {
+  color:#3f3f46!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-scope-summary > h2 {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-scope-summary > p {
+  color:#27272a!important;
+  border-top-color:rgba(9,9,11,.12);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-scope-summary > p > strong {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body.ui-journey-ready #scopeSuggestions .scope-option {
+  border-color:rgba(9,9,11,.14);
+  background:rgba(255,255,255,.55);
+  color:#18181b;
+}
+html[data-ui-theme="light"] body.ui-journey-ready #scopeSuggestions .scope-option:has(input:checked) { background:rgba(9,9,11,.09); border-color:rgba(9,9,11,.32); color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-project-list {
+  border-color:rgba(9,9,11,.15);
+  background:rgba(255,255,255,.98);
+  color:#09090b;
+  box-shadow:0 18px 44px rgba(9,9,11,.14),inset 0 1px rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(24px) saturate(112%);
+  backdrop-filter:blur(24px) saturate(112%);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-project-list .ui-project-option {
+  border-color:transparent;
+  background:transparent;
+  color:#27272a;
+  box-shadow:none;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-project-list .ui-project-option:hover {
+  border-color:rgba(9,9,11,.12);
+  background:rgba(9,9,11,.055);
+  color:#09090b;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-project-list .ui-project-option[aria-selected="true"] {
+  border-color:rgba(9,9,11,.22);
+  background:rgba(9,9,11,.09);
+  color:#09090b;
+  font-weight:550;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-project-list .ui-project-option:disabled { color:#a1a1aa; }
+html[data-ui-theme="light"] body.ui-journey-ready #selection,
+html[data-ui-theme="light"] body.ui-journey-ready #selection option { color-scheme:light; background:#f4f4f5; color:#09090b; }
+html[data-ui-theme="light"] body.ui-journey-ready #ui-result-home { border-color:rgba(9,9,11,.14); background:rgba(255,255,255,.56); box-shadow:0 16px 40px rgba(9,9,11,.08),inset 0 1px rgba(255,255,255,.82); }
+html[data-ui-theme="light"] body.ui-journey-ready .ui-stage-label,
+html[data-ui-theme="light"] body.ui-journey-ready .ui-ranking-table td:nth-child(2) { color:#09090b; }
+html[data-ui-theme="light"] body.ui-journey-ready .ui-stage-state,
+html[data-ui-theme="light"] body.ui-journey-ready .ui-stage-full-title,
+html[data-ui-theme="light"] body.ui-journey-ready .ui-ranking-table td:nth-child(3) { color:#71717a; }
+html[data-ui-theme="light"] body.ui-journey-ready .ui-project-menu,
+html[data-ui-theme="light"] body.ui-journey-ready .ui-project-create-menu { border-color:rgba(9,9,11,.14); background:rgba(255,255,255,.96); color:#09090b; box-shadow:0 18px 44px rgba(9,9,11,.15); }
+html[data-ui-theme="light"] body.ui-journey-ready :is(.ui-project-menu,.ui-project-create-menu,.ui-run-nav-menu) :is(button,summary,input,select) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-sidebar :is(.ui-top-identity,.ui-project-nav-slot,.ui-project-context,.ui-run-nav-state,.ui-run-nav-status,.ui-run-nav-menu,.ui-project-trigger > span) {
+  transition:color 520ms cubic-bezier(.22,1,.36,1),-webkit-text-fill-color 520ms cubic-bezier(.22,1,.36,1),background-color 520ms cubic-bezier(.22,1,.36,1),border-color 520ms cubic-bezier(.22,1,.36,1),box-shadow 520ms cubic-bezier(.22,1,.36,1);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-sidebar :is(.ui-project-context,.ui-run-nav-menu) {
+  border-color:transparent;
+  background:transparent;
+  box-shadow:none;
+}
+html[data-ui-theme="light"] body.ui-journey-ready :is(.ui-chart-track,.ui-quality-summary,.ui-candidate-state) { color:#52525b; }
+
+/* Empty candidate guidance sits on the white decision surface.  The journey
+   shell's default text tokens are tuned for the black canvas, so explicitly
+   restore a high-contrast neutral hierarchy here instead of letting the
+   heading inherit a near-white value.  Keep this surface quiet: no extra
+   glow, card fill, or competing accent. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-empty-guidance {
+  color:#52525b!important;
+  border-left-color:rgba(9,9,11,.16)!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-empty-guidance > strong,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-empty-guidance h3 {
+  color:#18181b!important;
+  font-size:14px;
+  font-weight:600;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-empty-guidance > p {
+  color:#52525b!important;
+  font-size:12px;
+  line-height:1.65;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-empty-guidance :is(button,a) {
+  color:var(--ui-green)!important;
+}
+html[data-ui-theme="light"] body.ui-journey-ready .ui-chart-track { background:var(--ui-line); }
+html[data-ui-theme="light"] body.ui-journey-ready .ui-ranking-table th { background:var(--ui-control-hover); }
+
+/* Locked collection routes remain useful reference information. Do not fade
+   the whole label: keep provider names and readiness readable, and convey the
+   selection with the radio and a quiet neutral fill. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes {
+  color:#27272a;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes :is(.ui-collection-route-heading,.ui-collection-route-group) > :is(h2,h3) {
+  color:#18181b;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-route-option,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-route-option:has(input:disabled:not(:checked)) {
+  opacity:1;
+  color:#27272a;
+  border-color:transparent;
+  background:transparent;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-route-option:has(input:checked) {
+  background:rgba(9,9,11,.045);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-route-option strong {
+  color:#27272a;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes :is(.ui-collection-route-heading p,.ui-collection-route-row legend,.ui-collection-route-option small,.ui-collection-route-detail,.ui-collection-route-note,.ui-collection-route-feedback) {
+  color:#52525b;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-route-option:focus-within {
+  outline-color:rgba(9,9,11,.55);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes :is(.ui-collection-route-tools,.ui-collection-route-footer) > button {
+  border-color:#e4e4e7;
+  background:#fff;
+  color:#27272a;
+  box-shadow:none;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes :is(.ui-collection-route-tools,.ui-collection-route-footer) > button:hover:not(:disabled) {
+  border-color:#d4d4d8;
+  background:#f4f4f5;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes :is(.ui-collection-route-tools,.ui-collection-route-footer) > button:disabled {
+  opacity:1;
+  background:#f4f4f5;
+  color:#52525b;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-collection-routes .ui-collection-route-feedback.is-error {
+  color:#b91c1c;
+}
+
+/* Journey disclosure text was authored for the black canvas and several
+   summaries keep fixed near-white values in ui-journey.css.  Reapply one
+   neutral hierarchy across every light research disclosure (including the
+   result accordion) so the same white-on-white failure cannot recur in the
+   next pane.  Galaxy surfaces intentionally retain their dark palette. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-source-disclosure,.ui-stage-disclosure,.ui-deep-disclosure,.ui-review-disclosure) > summary,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-result-home details.stage-result-disclosure > summary {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-deep-disclosure .ui-disclosure-title {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-deep-disclosure .ui-disclosure-meta {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-deep-disclosure > summary::after {
+  border-color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-source-disclosure,.ui-stage-disclosure,.ui-deep-disclosure,.ui-review-disclosure) > :not(summary),
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-result-home details.stage-result-disclosure > :not(summary) {
+  color:#3f3f46;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-source-disclosure,.ui-stage-disclosure,.ui-deep-disclosure,.ui-review-disclosure) > :not(summary) :is(h1,h2,h3,h4,strong,b,th),
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-result-home details.stage-result-disclosure > :not(summary) :is(h1,h2,h3,h4,strong,b,th) {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-source-disclosure,.ui-stage-disclosure,.ui-deep-disclosure,.ui-review-disclosure) > :not(summary) :is(p,small,label,td,.subtle,.hint-line),
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-result-home details.stage-result-disclosure > :not(summary) :is(p,small,label,td,.subtle,.hint-line) {
+  color:#52525b!important;
+}
+
+/* The same dark-canvas palette also appears outside the accordion headers:
+   execution tiles, candidate summaries, quality strips, result records and
+   step controls.  Keep these corrections centralized so a pane does not
+   need one-off light-mode patches for every descendant. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-journey-pane,#runView,#result,#ui-result-home) details > summary {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-journey-pane,#runView,#result,#ui-result-home) details > summary::after {
+  color:#52525b!important;
+  border-color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-journey-pane,#runView,#result,#ui-result-home) :is(.ui-empty-guidance,.ui-candidate-panel,.ui-quality-summary,.ui-concept-summary,.ui-channel,.ui-evidence-chart,#stages,#dataQuality,#collectionProgress,.stage-result-records) {
+  color:#3f3f46!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-candidate-panel,.ui-empty-guidance,.ui-quality-summary,.ui-concept-summary,.ui-channel,.ui-evidence-chart,#stages,#dataQuality,#collectionProgress,.stage-result-records) :is(h1,h2,h3,h4,strong,b,.ui-stage-label,.ui-disclosure-title,.ui-candidate-name) {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) :is(.ui-candidate-panel,.ui-empty-guidance,.ui-quality-summary,.ui-concept-summary,.ui-channel,.ui-evidence-chart,#stages,#dataQuality,#collectionProgress,.stage-result-records) :is(p,span,small,label,.subtle,.hint-line,.ui-stage-state,.ui-stage-full-title,.ui-quality-state,.ui-candidate-footer,.ui-candidate-state) {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #stages .ui-execution-stage > summary::after {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #result .stage-result-record :is(b,span) {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #result .stage-result-record b {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-step-guide {
+  color:#27272a!important;
+  border-color:rgba(9,9,11,.16)!important;
+  background:transparent!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-step-guide[data-status="error"] .ui-step-message {
+  color:#991b1b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-decision-overview .ui-candidate-expand {
+  border-color:rgba(9,9,11,.18)!important;
+  background:rgba(9,9,11,.045)!important;
+  color:#27272a!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-decision-overview .ui-candidate-expand:hover {
+  border-color:rgba(9,9,11,.32)!important;
+  background:rgba(9,9,11,.09)!important;
+  color:#09090b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-logo-mark {
+  border-color:rgba(9,9,11,.2)!important;
+  background:rgba(9,9,11,.055)!important;
+  color:#18181b!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat {
+  --chat-line:rgba(9,9,11,.15);
+  --chat-muted:#71717a;
+  --chat-accent:#09090b;
+  color:#09090b;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-sidebar,.chat-main,.chat-thread,.chat-main-content) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-sidebar-head strong,.chat-conversation,.chat-no-run h3,.chat-empty h3,.chat-message-role,.chat-markdown,.chat-markdown h1,.chat-markdown h2,.chat-markdown h3,.chat-markdown h4,.chat-block-header strong,.chat-composer textarea) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-conversation small,.chat-no-run p,.chat-activity,.chat-empty>p.chat-muted,.chat-message-head,.chat-message-head time,.chat-message-status,.chat-block-note,.chat-block-source,.chat-code-bar,.chat-evidence-id,.chat-tool-status,.chat-typing,.chat-conversations>.chat-muted) { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-conversation:hover,.chat-conversation.is-current) { background:var(--ui-control-hover); color:var(--ui-text); }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-conversation.is-current::before { background:var(--ui-green); }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-thread-toolbar button,.chat-block-header button,.chat-copy-message,.chat-code-bar button,.chat-suggestions button,.chat-attach) { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-thread-toolbar button,.chat-block-header button,.chat-copy-message,.chat-code-bar button,.chat-suggestions button,.chat-attach):is(:hover,:focus-visible) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-markdown :is(blockquote,.chat-block-note) { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-markdown code:not(pre code),.chat-markdown pre,.chat-block pre,.chat-html-preview,.chat-table-scroll) { border-color:rgba(9,9,11,.14); background:rgba(9,9,11,.055); color:#18181b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat :is(.chat-table-scroll td,.chat-table-scroll th) { color:#52525b; border-color:rgba(9,9,11,.12); }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-table-scroll th { background:var(--ui-control-hover); color:var(--ui-text); }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-composer {
+  border-color:rgba(9,9,11,.16);
+  background:rgba(255,255,255,.7);
+  box-shadow:0 14px 34px rgba(9,9,11,.085),inset 0 1px rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(25px) saturate(120%);
+  backdrop-filter:blur(25px) saturate(120%);
+}
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-composer:focus-within { border-color:rgba(9,9,11,.3); box-shadow:0 15px 36px rgba(9,9,11,.1),inset 0 1px rgba(255,255,255,.95),0 0 0 3px rgba(9,9,11,.045); }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-composer textarea::placeholder { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-no-run button { border-color:rgba(9,9,11,.16); background:rgba(255,255,255,.46); color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .research-chat .chat-error { color:#dc2626; background:rgba(229,72,77,.08); border-color:rgba(229,72,77,.2); }
+
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.ui-survey-card,.ui-files-dialog) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.ui-survey-card,.ui-files-dialog) :is(h2,h3,strong,b,summary) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.ui-survey-card,.ui-files-dialog) :is(p,label,small,.ui-survey-copy,.ui-survey-path,.ui-survey-notice,.ui-files-table td) { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-survey-card :is(.ui-survey-head h3,.ui-survey-state,.ui-survey-switch,.ui-survey-copy,.ui-survey-source,.ui-survey-preview) {
+  color:#52525b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) .ui-survey-card .ui-survey-head h3 {
+  color:#18181b!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research] :is(.ui-files-dialog-head,.ui-files-table th) { border-color:rgba(9,9,11,.12); background:rgba(255,255,255,.96); color:#18181b; }
+html[data-ui-theme="light"] body[data-ui-surface=research] .ui-survey-preview { background:rgba(9,9,11,.05); border-color:rgba(9,9,11,.13); color:#3f3f46; }
+
+html[data-ui-theme="light"] body[data-ui-surface=comments] {
+  --bg:#ffffff;
+  --panel:rgba(255,255,255,.58);
+  --ink:#09090b;
+  --muted:#71717a;
+  --line:rgba(9,9,11,.14);
+  --blue:#18181b;
+  background:var(--bg);
+  color:var(--ink);
+}
+html[data-ui-theme="light"] body[data-ui-surface=comments] :is(.card,.metric,.detail-metric,.job,.notice) { border-color:rgba(9,9,11,.14); background:rgba(255,255,255,.58); color:#09090b; box-shadow:0 12px 32px rgba(9,9,11,.055),inset 0 1px rgba(255,255,255,.8); }
+html[data-ui-theme="light"] body[data-ui-surface=comments] .job[aria-current=true] { border-color:rgba(9,9,11,.32); background:rgba(255,255,255,.78); }
+html[data-ui-theme="light"] body[data-ui-surface=comments] :is(header p,.muted,.footnote,.job-meta,.record small,.section-label,.metric small,.detail-metric span) { color:#71717a; }
+html[data-ui-theme="light"] body[data-ui-surface=comments] :is(h1,h2,h3,.metric strong,.detail-metric b) { color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface=comments] .eyebrow { color:#52525b; }
+html[data-ui-theme="light"] body[data-ui-surface=comments] .hint { border-left-color:rgba(9,9,11,.36); }
+html[data-ui-theme="light"] body[data-ui-surface=comments] .detail-panel { border-color:rgba(9,9,11,.14); }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-request-loader { background:rgba(255,255,255,.97); color:#09090b; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-loader-ring {
+  background:
+    radial-gradient(circle at 68% 30%,rgba(255,255,255,.98) 0 13%,transparent 43%),
+    radial-gradient(circle at 30% 72%,rgba(63,63,70,.11),rgba(161,161,170,.17) 28%,transparent 62%),
+    linear-gradient(145deg,#ffffff 0%,#f4f4f5 54%,#e4e4e7 100%);
+  box-shadow:inset 0 0 0 1px rgba(63,63,70,.10),inset 0 -12px 36px rgba(63,63,70,.12),0 14px 42px rgba(24,24,27,.07);
+  animation-name:ui-loader-orbit-light;
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-loader-word { color:#09090b; text-shadow:none; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-loader-word span { opacity:.96; animation:none; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-request-loader > p { color:#52525b; }
+
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar :is(.ui-project-trigger,.ui-project-trigger > span,.ui-project-context > details > summary,.ui-project-context select,.ui-run-nav-menu > summary,.ui-run-nav-status,.ui-run-nav-alert,.ui-current-product,.ui-workspace-label) {
+  color:#27272a!important;
+  opacity:1!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar #runStatus { color:#27272a!important; }
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar #runStatus.warn { color:#a16207!important; }
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar #runStatus.bad { color:#dc2626!important; }
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar :is(.ui-logo small,.ui-nav-tag,.ui-workspace-label) { color:#52525b!important; }
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-nav-label {
+  color:#09090b!important;
+  -webkit-text-fill-color:#09090b!important;
+  text-shadow:none;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-nav-link[data-working="true"] .ui-nav-label {
+  background-image:linear-gradient(105deg,#52525b 0%,#52525b 42%,#09090b 50%,#52525b 58%,#52525b 100%)!important;
+  background-size:300% 100%;
+  background-position:100% 0;
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+  animation:ui-nav-label-sheen 4.8s linear infinite;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-nav-link[data-error="true"] .ui-nav-label,
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-nav-link[data-error="true"] .ui-nav-status { color:#dc2626!important; }
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-nav-link[data-nav-state="completed"] .ui-nav-status { color:var(--ui-green)!important; }
+html[data-ui-theme="light"] body[data-ui-surface] .ui-request-loader {
+  background:rgba(255,255,255,.97)!important;
+  color:#09090b;
+  -webkit-backdrop-filter:blur(4px);
+  backdrop-filter:blur(4px);
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-loader-word { color:#09090b!important; text-shadow:none!important; }
+
+@media(max-width:1000px) {
+  html[data-ui-theme="light"] .ui-sidebar.ui-top-navigation { background:rgba(255,255,255,.86); }
+}
+
+@keyframes ui-loader-orbit-light {
+  0% { transform:rotate(90deg); box-shadow:inset 0 0 0 1px rgba(63,63,70,.10),inset 0 -12px 36px rgba(63,63,70,.12),0 14px 42px rgba(24,24,27,.07); }
+  50% { transform:rotate(270deg); box-shadow:inset 0 0 0 1px rgba(63,63,70,.08),inset 0 -8px 30px rgba(63,63,70,.09),0 12px 36px rgba(24,24,27,.055); }
+  100% { transform:rotate(450deg); box-shadow:inset 0 0 0 1px rgba(63,63,70,.10),inset 0 -12px 36px rgba(63,63,70,.12),0 14px 42px rgba(24,24,27,.07); }
+}
+
+html[data-ui-theme="light"]:has(body[data-ui-surface="research"].ui-journey-ready) { transition:background-color 520ms cubic-bezier(.22,1,.36,1); }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready { transition:background-color 520ms cubic-bezier(.22,1,.36,1); }
+html[data-ui-theme="light"]:has(body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active) {
+  scrollbar-gutter:stable;
+  background:#000000;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active { background:#000000; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-grid-canvas { opacity:0; visibility:visible; }
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-sidebar.ui-top-navigation {
+  isolation:isolate;
+  transition:background-color 520ms cubic-bezier(.22,1,.36,1),border-color 520ms cubic-bezier(.22,1,.36,1),-webkit-backdrop-filter 520ms cubic-bezier(.22,1,.36,1),backdrop-filter 520ms cubic-bezier(.22,1,.36,1);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-sidebar.ui-top-navigation::before {
+  position:absolute;
+  inset:0 0 -30px;
+  z-index:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.97) 0%,rgba(0,0,0,.84) 40%,rgba(0,0,0,.48) 74%,rgba(0,0,0,0) 100%);
+  content:"";
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 520ms cubic-bezier(.22,1,.36,1);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready .ui-sidebar.ui-top-navigation > * {
+  position:relative;
+  z-index:1;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar.ui-top-navigation {
+  --ui-header-control-border:rgba(255,255,255,.18);
+  --ui-header-control-fill:rgba(255,255,255,.055);
+  --ui-header-control-hover:rgba(255,255,255,.11);
+  border-bottom-color:transparent;
+  background:transparent;
+  -webkit-backdrop-filter:blur(22px) saturate(112%);
+  backdrop-filter:blur(22px) saturate(112%);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar.ui-top-navigation::before { opacity:1; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-top-identity,.ui-project-nav-slot,.ui-project-context,.ui-run-nav-state,.ui-run-nav-status,.ui-run-nav-menu,.ui-project-trigger > span) {
+  color:#edf0f5!important;
+  -webkit-text-fill-color:#edf0f5!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-project-nav-slot,.ui-project-context) {
+  border-color:transparent!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-logo,.ui-galaxy-link,.ui-project-trigger,.ui-project-context > details > summary,.ui-project-context select,.ui-run-nav-menu > summary,.ui-navigation-actions button,.ui-navigation-actions a,.ui-current-product,.ui-workspace-label,#runStatus) {
+  color:#edf0f5!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-project-trigger,.ui-project-context > details > summary,.ui-project-context select,.ui-run-nav-menu > summary,.ui-navigation-actions button,.ui-navigation-actions a) {
+  border-color:rgba(255,255,255,.18)!important;
+  background-color:rgba(255,255,255,.055)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.08)!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-logo-mark,.ui-project-trigger,.ui-project-context select,.ui-run-nav-menu > summary,.ui-navigation-actions button,.ui-navigation-actions a) {
+  border-color:rgba(255,255,255,.18)!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-logo small,.ui-nav-tag,.ui-workspace-label,.ui-nav-status,.ui-project-context > .field > label) {
+  color:#aeb6c1!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-link,
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-label {
+  color:#d7dce4!important;
+  -webkit-text-fill-color:#d7dce4!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-link:is(:hover,[aria-current="page"]) .ui-nav-label {
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-link[data-working="true"] .ui-nav-label {
+  background-image:linear-gradient(105deg,#b8c0cb 0%,#b8c0cb 42%,#ffffff 50%,#b8c0cb 58%,#b8c0cb 100%)!important;
+  background-size:300% 100%;
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-link[data-error="true"] :is(.ui-nav-label,.ui-nav-status) { color:#ffaaa2!important; -webkit-text-fill-color:#ffaaa2!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar .ui-nav-link[data-nav-state="completed"] .ui-nav-status { color:#8de2b6!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar #runStatus.warn { color:#ffd18d!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar #runStatus.bad { color:#ffaaa2!important; }
+/* Keep semantic colors readable when the light shell enters the black galaxy. */
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-primary-nav {
+  --ui-nav-working-text:#3d94ff;
+  --ui-nav-completed-text:#8cdbbc;
+  --ui-nav-error-text:#ffaaa2;
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-sidebar .ui-primary-nav .ui-nav-link[data-nav-state="completed"] :is(.ui-nav-label,.ui-nav-status,.ui-nav-icon) {
+  color:var(--ui-nav-completed-text,rgb(var(--ui-nav-completed-rgb)))!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-sidebar .ui-primary-nav .ui-nav-link[data-nav-state="working"] :is(.ui-nav-status,.ui-nav-icon) {
+  color:var(--ui-nav-working-text,rgb(var(--ui-nav-working-rgb)))!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface] .ui-sidebar .ui-primary-nav .ui-nav-link[data-nav-state="error"] :is(.ui-nav-label,.ui-nav-status,.ui-nav-icon) {
+  color:var(--ui-nav-error-text,rgb(var(--ui-nav-error-rgb)))!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-primary-nav .ui-nav-link[data-working="true"] .ui-nav-label {
+  --ui-nav-sheen-base:var(--ui-nav-working-text,rgb(var(--ui-nav-working-rgb)));
+  background-image:linear-gradient(105deg,var(--ui-nav-sheen-base) 0%,var(--ui-nav-sheen-base) 42%,color-mix(in srgb,var(--ui-nav-sheen-base),white 65%) 50%,var(--ui-nav-sheen-base) 58%,var(--ui-nav-sheen-base) 100%)!important;
+}
+@media(prefers-reduced-motion:reduce) {
+  html[data-ui-theme="light"] body[data-ui-surface=research].ui-journey-ready .ui-sidebar .ui-primary-nav .ui-nav-link[data-working="true"] .ui-nav-label {
+    background-image:none!important;
+    color:var(--ui-nav-sheen-base)!important;
+    -webkit-text-fill-color:currentColor!important;
+  }
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready.ui-galaxy-active .ui-sidebar :is(.ui-project-trigger,.ui-project-context > details > summary,.ui-run-nav-menu > summary,.ui-navigation-actions button,.ui-navigation-actions a):hover {
+  background-color:rgba(255,255,255,.12)!important;
+}
+
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff {
+  --journey-ink:#18181b;
+  --journey-muted:#71717a;
+  --journey-line:rgba(9,9,11,.12);
+  --journey-rim:rgba(9,9,11,.18);
+  color-scheme:light;
+  color:#18181b!important;
+  background:rgba(244,244,245,.84)!important;
+  border-color:rgba(9,9,11,.12)!important;
+  border-radius:24px;
+  corner-shape:superellipse;
+  box-shadow:0 12px 34px rgba(9,9,11,.06),inset 0 1px rgba(255,255,255,.88);
+  -webkit-backdrop-filter:blur(22px) saturate(108%);
+  backdrop-filter:blur(22px) saturate(108%);
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff :is(h2,h3,h4,summary,label,strong) { color:#18181b!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff :is(p,li,span,small,pre) { color:#52525b!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .subtle { color:#71717a!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff :is(input,button,.review-link) {
+  color:#18181b!important;
+  background:rgba(255,255,255,.88)!important;
+  border-color:rgba(9,9,11,.16)!important;
+}
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff :is(input,button,.review-link):focus-visible { outline:2px solid rgba(9,9,11,.42); outline-offset:3px; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff :is(.ui-design-materials,.ui-design-prompt,.ui-design-json) { background:transparent!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff pre { background:rgba(9,9,11,.035)!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .ui-design-material { border-top-color:rgba(9,9,11,.09); }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .ui-design-conflicts { border-left-color:#8a8a8f; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .ui-design-conflicts :is(p,li) { color:#52525b!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .ui-design-stage-status { color:#71717a!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .ui-design-success { color:#166534!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .notice.error { background:rgba(220,38,38,.08)!important; color:#991b1b!important; border-color:rgba(185,28,28,.35)!important; }
+html[data-ui-theme="light"] body[data-ui-surface="research"].ui-journey-ready:not(.ui-galaxy-active) #ui-design-handoff .notice.error > span { color:#991b1b!important; }
